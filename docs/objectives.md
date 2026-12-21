@@ -84,6 +84,6 @@ Objectives data lives in [`reports/_objectives_data.json`](https://github.com/te
 To regenerate this page:
 
 ```bash
-uvx --from "dse-oss-reports @ git+https://github.com/team-odsi/dse-oss-reports.git" \
+uvx --from "dse-oss-reports @ git+https://github.com/NASA-IMPACT/dse-oss-reports.git" \
   dse-oss-reports --config team.toml generate-docs
 ```
